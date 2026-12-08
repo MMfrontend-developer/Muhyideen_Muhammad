@@ -26,7 +26,7 @@ export interface SkillCategory {
 
 export const portfolioData = {
   name: "Muhyideen Muhammad ",
-  role: "Frontend Developer",
+  role: "Frontend Engineer",
   email: "mmuhyideen1234@gmail.com",
   socials: {
     github: "https://github.com/MMfrontend-developer",
