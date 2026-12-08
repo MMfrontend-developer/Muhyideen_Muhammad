@@ -1,4 +1,4 @@
-# Muhyideen Muhammad | Frontend Developer Portfolio
+# Muhyideen Muhammad | Frontend Engineer Portfolio
 
 A high-end, premium portfolio showcasing specialized frontend expertise in building performance-optimized, scalable, and visually stunning web applications.
 
